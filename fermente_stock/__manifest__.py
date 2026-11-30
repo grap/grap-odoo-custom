@@ -14,6 +14,7 @@
         "views/menu.xml",
         "views/view_product_product.xml",
         "views/view_product_template.xml",
+        "views/view_stock_move_line.xml",
         "views/view_stock_picking.xml",
     ],
 }
