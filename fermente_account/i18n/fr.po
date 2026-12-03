@@ -51,7 +51,37 @@ msgstr ""
 #. module: fermente_account
 #: model:ir.model.fields,help:fermente_account.field_res_partner__property_account_position_id
 #: model:ir.model.fields,help:fermente_account.field_res_users__property_account_position_id
+msgid "The fiscal position determines the taxes/accounts used for this contact."
+msgstr "La position fiscale détermine les taxes/comptes utilisés pour ce contact."
+
+#. module: fermente_account
+#. odoo-python
+#: code:addons/fermente_account/models/account_move_line.py:0
+#, python-format
+msgid " (Product %(product_name)s)"
+msgstr " (Produit %(product_name)s)"
+
+#. module: fermente_account
+#. odoo-python
+#: code:addons/fermente_account/models/account_move_line.py:0
+#, python-format
+msgid "Invoice line # %(number)d - %(description)s"
+msgstr "Ligne de facture n° %(number)d - %(description)s"
+
+#. module: fermente_account
+#: model:ir.model,name:fermente_account.model_account_move_line
+msgid "Journal Item"
+msgstr "Écriture comptable"
+
+#. module: fermente_account
+#. odoo-python
+#: code:addons/fermente_account/models/account_move_line.py:0
+#, python-format
 msgid ""
-"The fiscal position determines the taxes/accounts used for this contact."
+"Some accounts are missing. Please check the accounting configuration of the following lines: \n"
+"\n"
+"- %s"
 msgstr ""
-"La position fiscale détermine les taxes/comptes utilisés pour ce contact."
+"Certains comptes comptables sont manquants. Veuillez vérifier la configuration comptable pour les lignes suivantes : \n"
+"\n"
+"- %s"
