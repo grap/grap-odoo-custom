@@ -1,2 +1,3 @@
 id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
 pos_category_manager,pos_category_manager,point_of_sale.model_pos_category,point_of_sale.group_pos_user,1,1,1,1
+pos_make_payment_manager,pos_make_payment_manager,point_of_sale.model_pos_make_payment,point_of_sale.group_pos_user,1,1,1,1
