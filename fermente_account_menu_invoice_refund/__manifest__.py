@@ -4,7 +4,7 @@
 
 {
     "name": "Fermente - Account Menu Invoice Refund",
-    "version": "16.0.1.1.0",
+    "version": "16.0.1.2.0",
     "category": "Custom",
     "author": "GRAP",
     "website": "https://github.com/grap/grap-odoo-custom",
