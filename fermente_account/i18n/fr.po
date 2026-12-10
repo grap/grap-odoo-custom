@@ -1,25 +1,24 @@
 # Translation of Odoo Server.
 # This file contains the translation of the following modules:
+# 	* fermente_account
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 16.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-06-21 10:04+0000\n"
-"PO-Revision-Date: 2026-09-04 15:01+0200\n"
+"POT-Creation-Date: 2026-11-30 10:46+0000\n"
+"PO-Revision-Date: 2026-11-30 10:46+0000\n"
 "Last-Translator: \n"
 "Language-Team: \n"
-"Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Poedit 3.4.2\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
 
 #. module: fermente_account
 #: model:ir.model,name:fermente_account.model_account_account
 msgid "Account"
-msgstr "Compte comptable"
+msgstr "Compte"
 
 #. module: fermente_account
 #: model:ir.model,name:fermente_account.model_res_partner
@@ -33,12 +32,56 @@ msgid "Fiscal Position"
 msgstr "Position fiscale"
 
 #. module: fermente_account
+#: model_terms:ir.ui.view,arch_db:fermente_account.view_account_move_search_invoice
+msgid "Invoices To Process"
+msgstr "Factures à traiter"
+
+#. module: fermente_account
 #: model:ir.model,name:fermente_account.model_account_payment
 msgid "Payments"
 msgstr "Paiements"
+
+#. module: fermente_account
+#: model:ir.model.fields,field_description:fermente_account.field_account_account__smart_search
+#: model:ir.model.fields,field_description:fermente_account.field_account_payment__smart_search
+#: model:ir.model.fields,field_description:fermente_account.field_res_partner__smart_search
+msgid "Smart Search"
+msgstr ""
 
 #. module: fermente_account
 #: model:ir.model.fields,help:fermente_account.field_res_partner__property_account_position_id
 #: model:ir.model.fields,help:fermente_account.field_res_users__property_account_position_id
 msgid "The fiscal position determines the taxes/accounts used for this contact."
 msgstr "La position fiscale détermine les taxes/comptes utilisés pour ce contact."
+
+#. module: fermente_account
+#. odoo-python
+#: code:addons/fermente_account/models/account_move_line.py:0
+#, python-format
+msgid " (Product %(product_name)s)"
+msgstr " (Produit %(product_name)s)"
+
+#. module: fermente_account
+#. odoo-python
+#: code:addons/fermente_account/models/account_move_line.py:0
+#, python-format
+msgid "Invoice line # %(number)d - %(description)s"
+msgstr "Ligne de facture n° %(number)d - %(description)s"
+
+#. module: fermente_account
+#: model:ir.model,name:fermente_account.model_account_move_line
+msgid "Journal Item"
+msgstr "Écriture comptable"
+
+#. module: fermente_account
+#. odoo-python
+#: code:addons/fermente_account/models/account_move_line.py:0
+#, python-format
+msgid ""
+"Some accounts are missing. Please check the accounting configuration of the following lines: \n"
+"\n"
+"- %s"
+msgstr ""
+"Certains comptes comptables sont manquants. Veuillez vérifier la configuration comptable pour les lignes suivantes : \n"
+"\n"
+"- %s"

@@ -9,6 +9,9 @@
     "author": "GRAP",
     "website": "https://github.com/grap/grap-odoo-custom",
     "license": "AGPL-3",
-    "depends": ["account_menu_invoice_refund"],
-    "data": ["views/menu.xml"],
+    "depends": ["account_menu_invoice_refund", "fermente_account"],
+    "data": [
+        "views/menu.xml",
+        "views/view_account_move.xml",
+    ],
 }
