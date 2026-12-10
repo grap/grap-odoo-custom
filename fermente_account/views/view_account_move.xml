@@ -27,6 +27,10 @@ License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl.html).
         <field name="inherit_id" ref="account.view_move_form"/>
         <field name="arch" type="xml">
 
+            <xpath expr="//field[@name='line_ids']/tree" position="attributes">
+                <attribute name="limit">10000</attribute>
+            </xpath>
+
             <!-- MOVE fields -->
             <field name="partner_shipping_id" position="after">
                 <field name="fiscal_position_id" position="move"/>
