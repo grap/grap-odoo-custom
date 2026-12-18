@@ -8,7 +8,9 @@ from odoo import fields, models
 class ResCompany(models.Model):
     _inherit = "res.company"
 
-    complete_address = fields.Char(compute="_compute_complete_address")
+    complete_address = fields.Char(
+        compute="_compute_complete_address", compute_sudo=True
+    )
 
     worker_ids = fields.One2many(
         string="Workers",
