@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Copyright (C) 2025 - Today: Sylvain LE GAL (http://www.grap.coop)
+License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl.html).
+-->
+<odoo>
+
+    <record id="view_res_company_form" model="ir.ui.view">
+        <field name="model">res.company</field>
+        <field name="inherit_id" ref="base.view_company_form" />
+        <field name="arch" type="xml">
+            <field name="country_id" position="attributes">
+                <attribute name="attrs">{'required': 1}</attribute>
+            </field>
+            <field name="phone" position="attributes">
+                <attribute name="attrs">{'required': [('mobile', '=', False)]}</attribute>
+            </field>
+            <field name="mobile" position="attributes">
+                <attribute name="attrs">{'required': [('phone', '=', False)]}</attribute>
+            </field>
+        </field>
+    </record>
+
+</odoo>
