@@ -49,6 +49,16 @@ License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl.html).
                 <attribute name="invisible">1</attribute>
             </xpath>
 
+            <xpath expr="//field[@name='invoice_line_ids']/tree/field[@name='tax_ids']" position="attributes">
+                <attribute name="attrs">{'readonly': 1}</attribute>
+                <attribute name="groups">!account.group_account_manager</attribute>
+                <attribute name="force_save">1</attribute>
+             </xpath>
+
+            <xpath expr="//field[@name='invoice_line_ids']/tree/field[@name='tax_ids']" position="after">
+                <field name="tax_ids" widget="many2many_tags" domain="[('type_tax_use', '=?', parent.invoice_filter_type_domain), ('company_id', '=', parent.company_id), ('country_id', '=', parent.tax_country_id)]" context="{'append_type_to_tax_name': not parent.invoice_filter_type_domain}" options="{'no_create': True}" optional="show" groups="account.group_account_manager"/>
+            </xpath>
+
             <!-- Tab 'Move Lines' -->
             <xpath
                 expr="//field[@name='line_ids']//tree//field[@name='analytic_distribution']"
@@ -71,7 +81,6 @@ License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl.html).
             </field>
         </field>
     </record>
-
 
     <record id="view_account_move_tree" model="ir.ui.view">
         <field name="model">account.move</field>
