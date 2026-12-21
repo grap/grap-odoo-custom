@@ -20,3 +20,8 @@ Customize `point_of_sale` Front End.
 Customize `product_template`.
 
 - Field `availaible_in_pos` default True except in Joint Buying context
+
+**Accounting Changes**
+
+- for account payments and account moves (type=bank), the ``ref`` field
+  is simplified, removing 'Combinated' and just have the name of the pos.session.
