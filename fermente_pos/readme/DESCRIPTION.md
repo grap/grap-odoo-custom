@@ -23,5 +23,8 @@ Customize `product_template`.
 
 **Accounting Changes**
 
-- for account payments and account moves (type=bank), the ``ref`` field
-  is simplified, removing 'Combinated' and just have the name of the pos.session.
+- for account payments and related account moves (type=bank), the ``ref`` field
+  is simplified, removing 'Combinated' and just have the name of the ``pos.session``.
+
+- for account bank statement lines and related account moves (type=cash), the ``ref``
+  field is now filled with the name of the ``pos.session``.

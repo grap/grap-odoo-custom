@@ -17,3 +17,11 @@ class PosSession(models.Model):
         return super(
             PosSession, self.with_context(from_create_combine_account_payment=True)
         )._create_combine_account_payment(*args, **kwargs)
+
+    def _create_cash_statement_lines_and_cash_move_lines(self, *args, **kwargs):
+        return super(
+            PosSession,
+            self.with_context(
+                from_create_cash_statement_lines_and_cash_move_lines=True
+            ),
+        )._create_cash_statement_lines_and_cash_move_lines(*args, **kwargs)
