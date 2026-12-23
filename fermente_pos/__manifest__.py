@@ -16,6 +16,7 @@
         "views/view_pos_session.xml",
         "views/view_pos_order_line.xml",
         "views/view_pos_order.xml",
+        "views/view_res_config_settings.xml",
         "views/menu.xml",
     ],
     "assets": {
