@@ -14,6 +14,7 @@
         "security/ir.model.access.csv",
         "views/menu.xml",
         "views/view_project_task.xml",
+        "views/view_res_config_settings.xml",
     ],
     "assets": {
         "web.assets_backend": [
