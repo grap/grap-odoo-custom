@@ -10,8 +10,9 @@ License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl.html).
     <!-- ************************************************************ -->
     <!-- Change Icon -->
     <!-- ************************************************************ -->
-    <menuitem id="mrp.menu_mrp_root"
-        web_icon="fermente_mrp,static/src/img/icon.png"/>
+    <record id="mrp.menu_mrp_root" model="ir.ui.menu">
+        <field name="web_icon">fermente_mrp,static/src/img/icon.png</field>
+    </record>
 
     <!-- ************************************************************ -->
     <!-- Unhide standard menu -->
