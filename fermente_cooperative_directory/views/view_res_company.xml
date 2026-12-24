@@ -203,6 +203,8 @@ License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl.html).
         <field name="arch" type="xml">
             <kanban create="False">
                 <field name="id"/>
+                <field name="menu_background_color"/>
+                <field name="menu_font_color"/>
                 <field name="fiscal_type"/>
                 <field name="logo_web"/>
                 <field name="zip"/>
@@ -234,7 +236,10 @@ License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl.html).
                                 </strong>
                                 <ul>
                                     <li t-if="record.fiscal_type.raw_value" class="o_kanban_record_subtitle">
-                                        <field name="fiscal_type"/>
+                                        <span class="o_kanban_company_fermente_directory"
+                                            t-att-style="'color: ' + record.menu_font_color.raw_value + ' ; background-color: ' + record.menu_background_color.raw_value">
+                                            <field name="fiscal_type"/>
+                                        </span>
                                     </li>
                                     <li t-if="record.category_id.raw_value" class="o_kanban_record_subtitle">
                                         <field name="category_id"/>

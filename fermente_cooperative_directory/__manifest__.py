@@ -27,8 +27,10 @@
         "res_company_gitlab_link",
         "res_company_search_view",
         "web_view_leaflet_map",
+        "web_responsive_company",
         # GRAP
         "fiscal_company_base",
+        "fiscal_company_web_responsive_company",
         "hr_direct_address_home",
     ],
     "data": [
@@ -41,6 +43,11 @@
         "views/view_res_company.xml",
         "views/view_res_company_category.xml",
     ],
+    "assets": {
+        "web.assets_backend": [
+            "fermente_cooperative_directory/static/src/scss/fermente_cooperative_directory.scss",
+        ],
+    },
     "demo": [
         "demo/hr_employee.xml",
     ],
