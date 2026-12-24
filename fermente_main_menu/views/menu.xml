@@ -91,7 +91,7 @@ License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl.html).
     </record>
 
     <record id="base.menu_administration" model="ir.ui.menu">
-        <field name="sequence">350</field>
+        <field name="sequence">550</field>
     </record>
 
 
